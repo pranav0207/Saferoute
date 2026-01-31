@@ -1,0 +1,8 @@
+
+{
+  "name": "SafeRoute - Disaster Shelter Finder",
+  "description": "A smart disaster management system to help users locate safe shelters with real-time status and AI-powered recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
